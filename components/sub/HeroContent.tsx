@@ -46,14 +46,13 @@ const HeroContent = () => {
           variants={slideInFromLeft(0.8)}
           className="text-lg text-gray-400 my-5 max-w-[600px]"
         >
-          I&apos; am a 21-year-old passionate developer pursuing my Engineering degree at EPI Digital School in Sousse, specializing in software development. Alongside my studies, I work as a freelance developer on various projects, constantly enhancing my expertise in full-stack development and staying current with the latest technologies.
+          I&apos; m a Software Engineering student at EPI Digital School with a
+          strong passion for web, mobile, and AI development. I enjoy building
+          full-stack applications using modern technologies and continuously
+          improving my technical skills through academic, personal, and
+          freelance projects. My goal is to create scalable, user-friendly
+          solutions that solve real-world problems.
         </motion.p>
-        <motion.a
-          variants={slideInFromLeft(1)}
-          className="py-2 button-primary text-center text-white cursor-pointer rounded-lg max-w-[200px]"
-        >
-          Learn More!
-        </motion.a>
       </div>
 
       <motion.div

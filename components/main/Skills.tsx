@@ -1,9 +1,4 @@
-import {
-  Backend_skill,
-  Frontend_skill,
-  Full_stack,
-  Skill_data,
-} from "@/constants";
+import { All_skills } from "@/constants";
 import React from "react";
 import SkillDataProvider from "../sub/SkillDataProvider";
 import SkillText from "../sub/SkillText";
@@ -17,59 +12,56 @@ const Skills = () => {
     >
       <SkillText />
 
-      <div  className="flex flex-row justify-around flex-wrap mt-4 gap-5 items-center">
-      <h1 className='text-[30px] text-white font-medium mt-[10px] text-center mb-[15px]'>Skill data :</h1>
-        {Skill_data.map((image, index) => (
-          <SkillDataProvider
-            key={index}
-            src={image.Image}
-            width={image.width}
-            height={image.height}
-            index={index}
-          />
-        ))}
-      </div>
+      <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10">
+        Skills
+      </h1>
 
-      <div className="flex flex-row justify-around flex-wrap mt-4 gap-5 items-center">
-      <h1 className='text-[30px] text-white font-medium mt-[10px] text-center mb-[15px]'>Frontend skill : </h1>
-
-        {Frontend_skill.map((image, index) => (
-          <SkillDataProvider
-            key={index}
-            src={image.Image}
-            width={image.width}
-            height={image.height}
-            index={index}
-          />
-        ))}
+      <div className="flex flex-col items-center gap-5">
+        <div className="flex flex-row justify-center gap-5 flex-wrap">
+          {All_skills.slice(0, 5).map((skill, index) => (
+            <SkillDataProvider
+              key={index}
+              src={skill.Image}
+              width={skill.width}
+              height={skill.height}
+              index={index}
+            />
+          ))}
+        </div>
+        <div className="flex flex-row justify-center gap-5 flex-wrap">
+          {All_skills.slice(5, 9).map((skill, index) => (
+            <SkillDataProvider
+              key={index}
+              src={skill.Image}
+              width={skill.width}
+              height={skill.height}
+              index={index}
+            />
+          ))}
+        </div>
+        <div className="flex flex-row justify-center gap-5 flex-wrap">
+          {All_skills.slice(9, 12).map((skill, index) => (
+            <SkillDataProvider
+              key={index}
+              src={skill.Image}
+              width={skill.width}
+              height={skill.height}
+              index={index}
+            />
+          ))}
+        </div>
+        <div className="flex flex-row justify-center gap-5 flex-wrap">
+          {All_skills.slice(12, 14).map((skill, index) => (
+            <SkillDataProvider
+              key={index}
+              src={skill.Image}
+              width={skill.width}
+              height={skill.height}
+              index={index}
+            />
+          ))}
+        </div>
       </div>
-      <div className="flex flex-row justify-around flex-wrap mt-4 gap-5 items-center">
-      <h1 className='text-[30px] text-white font-medium mt-[10px] text-center mb-[15px]'>Backend skill : </h1>
-
-        {Backend_skill.map((image, index) => (
-          <SkillDataProvider
-            key={index}
-            src={image.Image}
-            width={image.width}
-            height={image.height}
-            index={index}
-          />
-        ))}
-      </div>
-      <div className="flex flex-row justify-around flex-wrap mt-4 gap-5 items-center">
-      <h1 className='text-[30px] text-white font-medium mt-[10px] text-center mb-[15px]'>Full stack : </h1>
-
-        {Full_stack.map((image, index) => (
-          <SkillDataProvider
-            key={index}
-            src={image.Image}
-            width={image.width}
-            height={image.height}
-            index={index}
-          />
-        ))}
-      </div>
-      
 
       <div className="w-full h-full absolute">
         <div className="w-full h-full z-[-10] opacity-30 absolute flex items-center justify-center bg-cover">

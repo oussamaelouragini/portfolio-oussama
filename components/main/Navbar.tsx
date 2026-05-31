@@ -1,6 +1,7 @@
 import { Socials } from "@/constants";
-import Image from "next/image";
 import React from "react";
+import { RxGithubLogo, RxLinkedinLogo } from "react-icons/rx";
+import { FaFacebook, FaInstagram } from "react-icons/fa";
 
 const Navbar = () => {
   return (
@@ -39,13 +40,11 @@ const Navbar = () => {
 
         <div className="flex flex-row gap-5">
           {Socials.map((social) => (
-            <a href={social.url} key={social.name} target="_blank" rel="noopener noreferrer">
-              <Image
-                src={social.src}
-                alt={social.name}
-                width={24}
-                height={24}
-              />
+            <a href={social.url} key={social.name} target="_blank" rel="noopener noreferrer" className="text-gray-300 hover:text-white transition-colors">
+              {social.name === "GitHub" && <RxGithubLogo size={24} />}
+              {social.name === "LinkedIn" && <RxLinkedinLogo size={24} />}
+              {social.name === "Facebook" && <FaFacebook size={24} />}
+              {social.name === "Instagram" && <FaInstagram size={24} />}
             </a>
           ))}
         </div>
