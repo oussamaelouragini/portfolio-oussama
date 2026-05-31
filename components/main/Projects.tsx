@@ -7,8 +7,8 @@ const Projects = () => {
       className="flex flex-col items-center justify-center py-20"
       id="projects"
     >
-      <div className="flex items-center justify-between w-full px-10">
-        <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-20">
+      <div className="flex items-center justify-between w-full px-4 sm:px-6 md:px-10">
+        <h1 className="text-3xl sm:text-4xl md:text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10 md:py-20">
           My Projects
         </h1>
         <a
@@ -20,7 +20,7 @@ const Projects = () => {
           See all ↗
         </a>
       </div>
-      <div className="h-full w-full flex flex-col md:flex-row gap-10 px-10">
+      <div className="h-full w-full flex flex-col md:flex-row gap-6 md:gap-10 px-4 sm:px-6 md:px-10">
         <ProjectCard
           src="/Expense tracker.png"
           title="Expense Tracker"

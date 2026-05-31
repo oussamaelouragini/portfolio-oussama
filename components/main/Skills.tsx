@@ -7,16 +7,16 @@ const Skills = () => {
   return (
     <section
       id="skills"
-      className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden pb-80 py-20"
-      style={{ transform: "scale(0.9" }}
+      className="flex flex-col items-center justify-center gap-3 h-full relative overflow-hidden pb-40 md:pb-80 py-10 md:py-20"
+      style={{ transform: "scale(0.9)" }}
     >
       <SkillText />
 
-      <h1 className="text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-10">
+      <h1 className="text-3xl sm:text-4xl md:text-[40px] font-semibold text-transparent bg-clip-text bg-gradient-to-r from-purple-500 to-cyan-500 py-6 md:py-10">
         Skills
       </h1>
 
-      <div className="flex flex-col items-center gap-5">
+      <div className="flex flex-col items-center gap-5 max-w-[90vw] sm:max-w-none">
         <div className="flex flex-row justify-center gap-5 flex-wrap">
           {All_skills.slice(0, 5).map((skill, index) => (
             <SkillDataProvider
